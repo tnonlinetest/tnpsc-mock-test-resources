@@ -13,6 +13,7 @@ General Tamil is 100 of the 200 questions in Group 4. We sorted all 1,000 Genera
 - Literature fell from 38 questions in 2024 to 11 in 2025.
 - Questions on Tamil scholars fell from 30 in 2022 to 9 in 2025.
 - The 2025 paper looks more like the 2011 and 2012 papers than the ones between 2014 and 2024.
+- For the exam on 10 January 2027, TNPSC has fixed 85 questions for grammar and language use and 15 for literature and scholars.
 
 ## Questions from each part, year by year
 
@@ -37,12 +38,29 @@ Average number of questions out of 100, rounded.
 
 The recent average hides a big jump: grammar was 40, 40 and then 80.
 
+## The pattern for the January 2027 exam
+
+TNPSC's notification for this exam (No. 11/2026) fixes the number of questions for each unit of General Tamil.
+
+| Unit | Questions |
+|---|---:|
+| Grammar (இலக்கணம்) | 25 |
+| Vocabulary (சொல்லகராதி) | 15 |
+| Writing skill (எழுதும் திறன்) | 15 |
+| Technical terms (கலைச் சொற்கள்) | 10 |
+| Reading comprehension (வாசித்தல்) | 15 |
+| Simple translation (எளிய மொழி பெயர்ப்பு) | 5 |
+| Literature, Tamil scholars and their service (இலக்கியம், தமிழ் அறிஞர்கள், தமிழ்த் தொண்டு) | 15 |
+| **Total** | **100** |
+
+So 85 questions are on grammar and language use, and 15 on literature and scholars. Of the ten papers above, 2011 (86 and 14) and 2025 (80 and 20) are the closest to this.
+
 ## What this means for preparation
 
-1. **Give grammar the most time.** It was the biggest part in each of the last three papers, with 80 questions in the latest one.
-2. **Practise language use, not only rules.** This part also covers root words, opposite words, matching English terms with Tamil terms, correcting errors and putting words in order.
-3. **Don't drop literature and Tamil scholars.** Together they gave 60 questions in both 2022 and 2024.
-4. **Solve the 2025 paper first, then 2024 and 2022.** You will see both kinds of paper.
+1. **Give grammar and language use the most time.** They cover 85 of the 100 questions in the new pattern.
+2. **Practise language use, not only rules.** Vocabulary, writing, technical terms, reading and translation together have 60 questions.
+3. **Keep literature and Tamil scholars to a smaller share.** They gave 60 questions in both 2022 and 2024, but have only 15 in the new pattern.
+4. **Solve the 2025 paper first.** The 2022 and 2024 papers are still good practice, but their balance is different.
 
 The next Group 4 exam is on **10 January 2027**.
 
@@ -50,7 +68,7 @@ The next Group 4 exam is on **10 January 2027**.
 
 - The papers are the ten Group 4 papers listed below. No paper is included for years that are not listed.
 - Each question was placed in one part. Some questions could fit two parts, so another person's count may differ by a few.
-- The 2025 result is one paper. Read it as a direction, not a prediction for the next exam.
+- The year-wise counts are ours. The January 2027 numbers are from the TNPSC notification.
 - Only General Tamil is counted here. [General Studies is on its own page](./).
 
 ## The ten papers, with answers (in Tamil)
