@@ -65,7 +65,7 @@ The next Group 4 exam is on **10 January 2027**.
 - The papers are the ten Group 4 papers listed below. No paper is included for years that are not listed.
 - Each question was placed in one unit. Some questions could fit two units, so another person's count may differ by a few.
 - Only three papers are from 2022 or later. Read the change as a direction, not a prediction for the next exam.
-- Only General Studies is counted here, not the General Tamil or General English part.
+- Only General Studies is counted here. [General Tamil has its own analysis page](group-4-general-tamil-question-analysis.html).
 
 ## The ten papers, with answers
 
